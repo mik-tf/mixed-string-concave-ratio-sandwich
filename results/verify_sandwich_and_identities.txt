@@ -1,0 +1,23 @@
+[PASS] 50-dps working precision lower bound (j_{-1/3,2}/j_{-1/3,1})^2 = 7.142343773495749250013795
+       falling 1-x exact: lam1=7.83734743894, lam2=55.9770296813
+[PASS] 50-dps working precision upper bound (j_{-2/3,2}/j_{-2/3,1})^2 = 12.69581088643417337482288
+       rising x exact:    lam1=3.47661900799, lam2=44.1384974497
+[PASS] FEM N=800 falling 1-x : lam1=7.837349, lam2=55.976846, ratio=7.14231915 (err=2.462e-05)
+[PASS] FEM N=800 rising x    : lam1=3.476616, lam2=44.138325, ratio=12.69577056 (err=4.033e-05)
+[PASS] FEM N=800 uniform 1   : lam1=2.467400, lam2=22.206546, ratio=8.99997687 (err=2.313e-05)
+[PASS] Tent apex monotonicity across 15 apexes: min_diff=0.000012, range=[7.142300, 12.695739]
+[PASS] Concave mixture & arch check (34 densities): observed ratios in [7.72940694, 12.15330244]
+[PASS] Endpoint energy identity (1.2+0.6x-0.7x^2): LHS=-0.10098289, RHS=-0.10098386, diff=9.70e-07
+[PASS] Endpoint energy identity (0.4+1.5x-0.9x^2): LHS=-0.09418618, RHS=-0.09418483, diff=1.34e-06
+[PASS] Endpoint energy identity (2.0-0.5x-0.5x^2): LHS=-0.16301641, RHS=-0.16301904, diff=2.63e-06
+[PASS] 50-dps cosine moment: int_0^1 x d = 0.18012654869748937146 == 16/(9*pi^2)
+[PASS] Green response H(a) > 0 on core [5/600,595/600] for falling 1-x : core_min=5.569e-08, min_all > -1e-10, max=1.182e-01
+[PASS] Green response H(a) < 0 on core [5/600,595/600] for rising x    : min=-1.654e-01, core_max=-4.639e-08, max_all=2.353e-11
+[PASS] Green response H(a) at uniform 1: |H(0.5)| < 1e-12, H<0 on core (0,0.5), H>0 on core (0.5,1)
+[PASS] Non-concave terminal step b=0.10: exact ratio=94.2024, FEM ratio=93.5775
+[PASS] Non-concave terminal step b=0.05: exact ratio=192.8534, FEM ratio=190.3193
+[PASS] Non-concave terminal step b=0.02: exact ratio=488.9165, FEM ratio=472.5193
+[PASS] Non-concave two-bump r=0.05: exact compliance ratio=1.576014, FEM ratio=1.605879 (< 7.1423)
+[PASS] Non-concave two-bump r=0.02: exact compliance ratio=1.329431, FEM ratio=1.362493 (< 7.1423)
+[PASS] Non-concave two-bump r=0.01: exact compliance ratio=1.222222, FEM ratio=1.268066 (< 7.1423)
+ALL VERIFICATION CHECKS PASSED: verify_sandwich_and_identities.py

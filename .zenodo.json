@@ -1,0 +1,31 @@
+{
+  "title": "Sharp Two-Sided Concave Eigenvalue Ratio Sandwich and Non-Concave Extremal Collapse for the Mixed Dirichlet-Neumann Vibrating String",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/mixed-string-concave-ratio-sandwich",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Consider the inhomogeneous vibrating string -u'' = lambda rho(x) u on [0, 1] subject to mixed Dirichlet-Neumann boundary conditions u(0) = 0 and u'(1) = 0, where rho in C([0, 1]) is concave, nonnegative, and positive on (0, 1), with no symmetry or monotonicity assumptions. We prove the sharp two-sided sandwich (j_{-1/3, 2} / j_{-1/3, 1})^2 = 7.14234377349574925... &lt;= lambda_2(rho) / lambda_1(rho) &lt;= (j_{-2/3, 2} / j_{-2/3, 1})^2 = 12.69581088643417337..., where j_{nu, k} is the k-th positive zero of the Bessel function J_nu. Equality holds on the left if and only if rho(x) = c(1 - x) and on the right if and only if rho(x) = c x (c &gt; 0), placing the uniform string rho = 1 (ratio 9) strictly inside the interval. Our proof combines L^1-compact tent mixtures, Wronskian quotient monotonicity, Green-function contact exclusion, a mixed endpoint energy identity rho(1) d(1) = int_0^1 x rho' d, and an analytical affine derivative at constant density. Outside concavity, terminal step densities drive lambda_2/lambda_1 -&gt; infinity while two-bump concentrations collapse lambda_2/lambda_1 -&gt; 1. Core algebraic, moment-obstruction, integration-by-parts, Green-contact, and two-mass eigenvalue kernels are formalized in Lean 4 on Mathlib v4.36.0.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "vibrating string",
+    "eigenvalue ratio",
+    "concave density",
+    "mixed boundary conditions",
+    "Bessel zeros",
+    "Green function"
+  ],
+  "language": "eng"
+}
