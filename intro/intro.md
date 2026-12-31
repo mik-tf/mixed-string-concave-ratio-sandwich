@@ -2,7 +2,7 @@
 title: "Tilting a vibrating string: sharp eigenvalue ratio bounds for pinned-free strings with concave weight"
 description: "A plain-language introduction to the paper: when a vibrating string is pinned at one end and free at the other, any concave weight distribution locks its squared second-to-first frequency ratio between 7.142 and 12.696, while non-concave weights shatter both bounds."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -25,7 +25,7 @@ header_title: "Tilting a vibrating string"
 
 **Keywords.** vibrating string; eigenvalue ratio; concave density; mixed boundary conditions; Bessel functions.
 
-*Version 1.0, 2026-12-30. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822283](https://doi.org/10.5281/zenodo.25822283). This text is licensed under CC BY 4.0.*
 
 # Pinned-free strings versus fixed strings {#sec.pinned}
 

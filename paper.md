@@ -2,7 +2,7 @@
 title: "Sharp Two-Sided Concave Eigenvalue Ratio Sandwich and Non-Concave Extremal Collapse for the Mixed Dirichlet-Neumann Vibrating String"
 description: "For the mixed Dirichlet-Neumann vibrating string with nonnegative concave density, we prove the sharp two-sided eigenvalue ratio sandwich between the falling and rising ramp Bessel ratios and show that non-concave densities violate both bounds to infinity and unity."
 author: "Michaël Perreault"
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 mainfont: "Latin Modern Roman"
 mainfontoptions: "SmallCapsFont=Latin Modern Roman Caps"
@@ -31,7 +31,7 @@ where $j_{\nu,k}$ is the $k$-th positive zero of the Bessel function $J_\nu$. Eq
 
 **MSC 2020.** 34L15 (primary); 34B24, 49R05 (secondary).
 
-*Version 1.0, 2026-12-30. Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25822283](https://doi.org/10.5281/zenodo.25822283). Research paper. The text is licensed under CC BY 4.0; the accompanying code is MIT-licensed.*
 
 ```{=latex}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -423,7 +423,7 @@ Theorem \ref{thm:sandwich} establishes the sharp two-sided eigenvalue ratio sand
 
 # Code and data {#sec.code}
 
-This archive holds the Lean 4 project (`lean/`), verification and plotting scripts (`code/`), archived outputs (`results/`), figures (`figures/`), and the companion introduction under `intro/`. Scripts use Python 3 with `numpy`, `mpmath`, and `matplotlib`: `make check` runs all verification scripts, `make figures` regenerates the figures, `make pdf` compiles both PDFs via `mdtexpdf`, and `make lean` builds the Lean 4 formalization. The code and data are archived at https://github.com/mik-tf/mixed-string-concave-ratio-sandwich; the archived DOI is added in version 1.0.1.
+This archive holds the Lean 4 project (`lean/`), verification and plotting scripts (`code/`), archived outputs (`results/`), figures (`figures/`), and the companion introduction under `intro/`. Scripts use Python 3 with `numpy`, `mpmath`, and `matplotlib`: `make check` runs all verification scripts, `make figures` regenerates the figures, `make pdf` compiles both PDFs via `mdtexpdf`, and `make lean` builds the Lean 4 formalization. The code and data are archived at https://github.com/mik-tf/mixed-string-concave-ratio-sandwich (DOI: 10.5281/zenodo.25822283).
 
 # Acknowledgements {#sec.ack .unnumbered}
 

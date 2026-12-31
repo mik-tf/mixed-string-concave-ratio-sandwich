@@ -2,7 +2,11 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30.
+Version 1.0.1, 2026-12-31.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25822283.svg)](https://doi.org/10.5281/zenodo.25822283)
+
+Archived at [doi:10.5281/zenodo.25822283](https://doi.org/10.5281/zenodo.25822283).
 
 For the inhomogeneous vibrating string $-u'' = \lambda\rho(x)u$ on $[0, 1]$ with mixed Dirichlet-Neumann boundary conditions $u(0) = 0$ and $u'(1) = 0$ and continuous nonnegative concave density $\rho$ (positive on $(0, 1)$, with no symmetry or monotonicity assumptions), this research paper proves the sharp two-sided eigenvalue ratio sandwich and demonstrates that both bounds collapse completely outside concavity.
 
@@ -41,7 +45,7 @@ The compiled Lean 4 proof modules (`Core.lean` and `EnergyAndGreen.lean` under `
 
 ## Cite as
 
-Michaël Perreault, *Sharp Two-Sided Concave Eigenvalue Ratio Sandwich and Non-Concave Extremal Collapse for the Mixed Dirichlet-Neumann Vibrating String*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Sharp Two-Sided Concave Eigenvalue Ratio Sandwich and Non-Concave Extremal Collapse for the Mixed Dirichlet-Neumann Vibrating String*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 
